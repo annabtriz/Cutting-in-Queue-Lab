@@ -1,4 +1,5 @@
 #include <iostream>
+#pragma once
 
 class Job
 {
@@ -26,4 +27,4 @@ public:
   {
     return priority;
   }
-}
+};
